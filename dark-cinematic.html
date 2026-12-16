@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090605">
+<title>Rizky & Alya | Dark Cinematic Wedding</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#d9aa69;--gold-light:#f4d8ad;--wine:#641a24;--ink:#090605;--cream:#f4e6d1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:var(--cream);font-family:Montserrat,sans-serif;font-weight:300}button{font:inherit}
+.cover{min-height:100svh;position:relative;display:flex;align-items:flex-end;justify-content:center;overflow:hidden;background:#100907 url('https://images.unsplash.com/photo-1519741497674-611481863552?q=90&w=2200') center 35%/cover no-repeat}
+.cover:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(5,3,3,.98),rgba(5,3,3,.55) 48%,rgba(5,3,3,.16))}
+.cover:after{content:"";position:absolute;inset:14px;border:1px solid #d9aa6980;pointer-events:none}
+.brand{position:absolute;top:30px;left:0;right:0;text-align:center;color:var(--gold-light);letter-spacing:.25em;font-size:.68rem;z-index:2}
+.cover-content{position:relative;z-index:1;text-align:center;width:min(760px,92%);padding:4rem 1rem 5rem}
+.kicker,.eyebrow{letter-spacing:.28em;text-transform:uppercase;font-size:.68rem;color:var(--gold-light)}
+h1{font:400 clamp(4.3rem,13vw,8.5rem)/.95 'Great Vibes',cursive;color:#e9b875;margin:.55rem 0;text-shadow:0 4px 25px #000}
+.cover p{font:italic 1.25rem/1.5 'Cormorant Garamond',serif;max-width:520px;margin:1rem auto 1.8rem}
+.gold-btn{border:1px solid var(--gold);background:linear-gradient(135deg,#e5bb80,#a46a38);color:#170d08;padding:13px 24px;border-radius:99px;letter-spacing:.1em;text-transform:uppercase;font-size:.7rem;font-weight:600;cursor:pointer;box-shadow:0 0 25px #d9aa6930}
+.music{position:fixed;z-index:5;right:18px;top:18px;border:1px solid var(--gold);border-radius:99px;background:#100b09e8;color:var(--gold-light);padding:10px 14px;font-size:.7rem;cursor:pointer;backdrop-filter:blur(8px)}
+.section{padding:5.2rem 1.2rem;text-align:center;position:relative;background:radial-gradient(ellipse at top,#24120f,#090605 68%)}
+.section:nth-child(even){background:#090605}
+h2{font:500 clamp(2.5rem,7vw,4rem) 'Cormorant Garamond',serif;color:var(--gold-light);margin:.5rem 0 1rem}
+.copy{max-width:660px;margin:auto;line-height:1.9;color:#d6c7b4;font-size:.88rem}
+.ornament{color:var(--gold);font-size:1.5rem;margin:1.4rem}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;max-width:760px;margin:2rem auto}
+.card{border:1px solid #a9794b;border-radius:22px;padding:1.5rem;background:linear-gradient(145deg,#21130fdd,#0d0908ee);box-shadow:inset 0 0 25px #d9aa6910}
+.card h3{font:500 1.7rem 'Cormorant Garamond',serif;color:var(--gold-light);margin:.35rem 0 .6rem}.card p{font-size:.8rem;line-height:1.8;color:#d6c7b4;margin:.2rem}
+.menu-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;max-width:780px;margin:2rem auto}
+.menu-card{display:flex;align-items:center;gap:1rem;text-align:left;text-decoration:none;color:var(--cream);border:1px solid var(--gold);border-radius:18px;padding:1rem;background:linear-gradient(110deg,#23140f,#0c0807);transition:.25s}
+.menu-card:hover{transform:translateY(-3px);box-shadow:0 8px 28px #d9aa6922}.ico{font-size:1.55rem;color:var(--gold)}
+.menu-card strong{display:block;font:500 1.35rem 'Cormorant Garamond',serif;color:var(--gold-light)}.menu-card small{font-size:.66rem;color:#c7b49e}
+.timeline{max-width:620px;margin:2rem auto;text-align:left;border-left:1px solid var(--gold);padding-left:1.6rem}
+.event{margin:0 0 1.7rem;position:relative}.event:before{content:"";position:absolute;width:9px;height:9px;border-radius:50%;background:var(--gold);left:-2rem;top:.45rem}
+.event h3{font:500 1.5rem 'Cormorant Garamond',serif;color:var(--gold-light);margin:0}.event p{color:#cdbda9;font-size:.82rem;line-height:1.8;margin:.3rem 0}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;max-width:760px;margin:2rem auto}
+.gallery img{width:100%;height:220px;object-fit:cover;border-radius:15px;border:1px solid #9b7048;filter:saturate(.75)}
+.rsvp{max-width:540px;margin:2rem auto;border:1px solid var(--gold);border-radius:24px;padding:1.5rem;background:#160e0b}
+.rsvp input,.rsvp select,.rsvp textarea{width:100%;padding:13px;margin:.4rem 0;background:#0b0807;border:1px solid #6f5138;border-radius:10px;color:var(--cream)}
+footer{padding:2rem 1rem;text-align:center;border-top:1px solid #a9794b;color:var(--gold-light);font:1rem 'Cormorant Garamond',serif;letter-spacing:.04em}
+.toast{position:fixed;z-index:9;bottom:20px;left:50%;transform:translateX(-50%);background:#24160f;border:1px solid var(--gold);padding:12px 18px;border-radius:99px;color:var(--gold-light);font-size:.78rem;display:none}
+@media(max-width:600px){.cards,.menu-grid{grid-template-columns:1fr}.gallery{grid-template-columns:1fr 1fr}.gallery img{height:170px}.gallery img:last-child{display:none}.cover{min-height:94svh}.cover-content{padding-bottom:3.6rem}}
+</style>
+</head>
+<body>
+<button class="music" id="musicBtn">♫ Musik: nonaktif</button>
+<header class="cover" id="home"><div class="brand">AQUEST INVITATION</div><div class="cover-content">
+<div class="kicker">The Wedding Of</div><h1>Rizky &amp; Alya</h1>
+<p>“Dengan penuh cinta, kami mengundang Anda untuk menjadi saksi awal perjalanan bahagia kami.”</p>
+<button class="gold-btn" onclick="document.getElementById('undangan').scrollIntoView({behavior:'smooth'})">Buka Undangan ✦</button>
+</div></header>
+<main id="undangan">
+<section class="section"><div class="eyebrow">Assalamu’alaikum Warahmatullahi Wabarakatuh</div><h2>Dengan Memohon Rahmat &amp; Ridha Allah</h2>
+<p class="copy">Merupakan kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu pada hari bahagia kami.</p>
+<div class="ornament">✧ ❦ ✧</div><h2>Rizky <span style="font-family:'Great Vibes';color:var(--gold)">&amp;</span> Alya</h2>
+<p class="copy">Putra dari Bapak … &amp; Ibu …<br>Putri dari Bapak … &amp; Ibu …</p></section>
+<section class="section"><div class="eyebrow">Save The Date</div><h2>Hari Bahagia Kami</h2><p class="copy">Minggu, 20 Desember 2026</p>
+<div class="cards"><article class="card"><div class="ico">☾</div><h3>Akad Nikah</h3><p>08.00 WIB – selesai</p><p>Gedung Mahoni, Bandung</p></article><article class="card"><div class="ico">✦</div><h3>Resepsi</h3><p>11.00 – 14.00 WIB</p><p>Gedung Mahoni, Bandung</p></article></div></section>
+<section class="section"><div class="eyebrow">Our Love Story</div><h2>Kisah Kami</h2><p class="copy">Perjalanan sederhana yang membawa kami pada satu tujuan: tumbuh bersama, saling menjaga, dan mengukir masa depan.</p>
+<div class="timeline"><div class="event"><h3>Pertama Bertemu</h3><p>Awal cerita kami dimulai dari pertemuan sederhana yang tak pernah kami sangka.</p></div><div class="event"><h3>Menjalin Cerita</h3><p>Hari demi hari kami lalui dengan saling mengenal, memahami, dan menguatkan.</p></div><div class="event"><h3>Menuju Selamanya</h3><p>Dengan doa dan restu keluarga, kami memutuskan melangkah bersama.</p></div></div></section>
+<section class="section"><div class="eyebrow">Captured Moments</div><h2>Galeri Moment</h2><p class="copy">Beberapa kenangan indah dalam perjalanan kami.</p>
+<div class="gallery"><img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=85&w=900" alt="Momen pasangan"><img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?q=85&w=900" alt="Momen pernikahan"><img src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?q=85&w=900" alt="Dekorasi pernikahan"></div></section>
+<section class="section"><div class="eyebrow">Your Presence Is A Gift</div><h2>Wedding Gift</h2><p class="copy">Doa restu Anda merupakan hadiah terindah bagi kami. Namun jika ingin mengirimkan tanda kasih, dapat melalui rekening berikut.</p>
+<div class="card" style="max-width:440px;margin:1.5rem auto"><h3>Bank BCA</h3><p id="rekening">1234567890</p><p>a.n. Rizky Pratama</p><button class="gold-btn" onclick="copyRekening()">Salin Nomor Rekening</button></div></section>
+<section class="section"><div class="eyebrow">Kindly Respond</div><h2>Konfirmasi Kehadiran</h2><form class="rsvp" onsubmit="sendRsvp(event)">
+<input id="nama" placeholder="Nama Anda" required><select id="hadir"><option value="Hadir">Insya Allah hadir</option><option value="Tidak hadir">Mohon maaf, belum bisa hadir</option></select><input id="jumlah" type="number" min="1" max="5" value="1" aria-label="Jumlah tamu"><textarea id="pesan" rows="3" placeholder="Tuliskan doa dan ucapan"></textarea><button class="gold-btn" type="submit">Kirim Konfirmasi</button></form></section>
+<section class="section"><div class="eyebrow">With Love</div><h2>Terima Kasih</h2><p class="copy">Merupakan kebahagiaan bagi kami apabila Anda berkenan hadir dan memberikan doa restu. Sampai jumpa di hari istimewa kami.</p><div class="ornament">❦</div><h2 style="font-family:'Great Vibes'">Rizky &amp; Alya</h2></section>
+</main>
+<footer>© 2026 AQUEST INVITATION &nbsp;|&nbsp; Made by AQUEST TECH ♥</footer><div class="toast" id="toast"></div>
+<script>
+const toast=m=>{const t=document.getElementById('toast');t.textContent=m;t.style.display='block';clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>t.style.display='none',2400)};
+document.getElementById('musicBtn').addEventListener('click',e=>{const b=e.currentTarget,on=b.dataset.on!=='1';b.dataset.on=on?'1':'0';b.textContent=on?'♫ Musik: demo aktif':'♫ Musik: nonaktif';toast(on?'Tombol musik demo aktif. Audio belum dipasang.':'Musik dinonaktifkan.')});
+function copyRekening(){const v=document.getElementById('rekening').textContent;if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(v).then(()=>toast('Nomor rekening berhasil disalin.')).catch(()=>toast('Silakan salin manual: '+v))}else toast('Silakan salin manual: '+v)}
+function sendRsvp(e){e.preventDefault();toast('Demo RSVP berhasil dicatat di halaman ini. Belum tersambung ke database.')}
+</script>
+</body></html>
